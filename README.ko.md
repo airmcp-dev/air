@@ -1,5 +1,7 @@
 # air
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-airmcp-dev-air-a6a2a894/badge.svg)](https://www.tensorblock.co/mcp/servers/github-airmcp-dev-air-a6a2a894)
+
 MCP 서버를 위한 TypeScript 프레임워크.
 
 도구 하나에 함수 하나. 플러그인 하나에 한 줄. 보안, 캐시, 재시도 — 전부 내장.

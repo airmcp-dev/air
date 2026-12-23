@@ -1,5 +1,7 @@
 # air
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-airmcp-dev-air-a6a2a894/badge.svg)](https://www.tensorblock.co/mcp/servers/github-airmcp-dev-air-a6a2a894)
+
 TypeScript framework for building MCP servers.
 
 One function per tool. One line per plugin. Security, caching, retry — all built in.
